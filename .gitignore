@@ -92,3 +92,4 @@ engine/groq.keys
 .vscode/
 .idea/
 .fleet/
+.neon
